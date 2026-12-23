@@ -2,7 +2,7 @@
 
 **A first Flutter CRUD app: list, add, edit and delete student records.**
 
-The repository is named `todo-app`, but the app manages students. I built it to understand how screens pass data to each other before moving on to storage and state-management packages.
+The repository is named `todo-app`, but the app manages students. It is a compact example of how Flutter screens pass data to each other without a storage or state-management package.
 
 **Status:** completed learning exercise. Records are held in memory.
 
@@ -49,7 +49,7 @@ flutter run
 
 ## What came next
 
-The same pattern of returning a result from a screen appears in my later Expense Tracker, with local storage added.
+The same pattern of returning a result from a screen appears in the later [Expense Tracker](https://github.com/LaraibBashir/expense-tracker), with local storage added.
 
 ## Author
 
